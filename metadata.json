@@ -1,0 +1,5 @@
+{
+  "name": "PersonalTrainer AI",
+  "description": "Um aplicativo de personal trainer inteligente que gera fichas de treino semanais personalizadas, com vídeos demonstrativos e acompanhamento de progresso.",
+  "requestFramePermissions": []
+}
